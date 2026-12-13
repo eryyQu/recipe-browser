@@ -1,0 +1,28 @@
+modLoader = "javafml"
+loaderVersion = "[1,)"
+license = "MIT"
+
+[[mods]]
+modId = "recipebrowser"
+version = "1.0.0"
+displayName = "Recipe Browser"
+authors = "eryyqu"
+description = """
+\u00a76Recipe Browser\u00a7r \u00a77by\u00a7r \u00a7beryyqu\u00a7r
+In-game recipe browser for BetterMC. Open it with the \u00a7eRecipes\u00a7r button on the left side of your inventory or with the B key.
+Client-side only.
+"""
+
+[[dependencies.recipebrowser]]
+modId = "neoforge"
+type = "required"
+versionRange = "[26.1.2,)"
+ordering = "NONE"
+side = "CLIENT"
+
+[[dependencies.recipebrowser]]
+modId = "minecraft"
+type = "required"
+versionRange = "[26.1,26.3)"
+ordering = "NONE"
+side = "CLIENT"
